@@ -23,6 +23,6 @@ export const SOCIALS: SocialLink[] = [
   },
   {
     name: "Twitter",
-    href: "https://twitter.com/Tom910ru",
+    href: "https://twitter.com/amarchenko_dev",
   },
 ];

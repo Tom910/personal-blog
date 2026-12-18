@@ -173,7 +173,7 @@ If we are using webpack we have some tools like [webpack-bundle-analyzer](https:
 
 In my experience CSS always grow size because we usually add new functionality, and sometimes we refactor or delete functionality but in all these cases increases our CSS. One of the reasons why Zombie CSS is happening is that we don't have linters and we can just skip removing unnecessary CSS after changing our JS. I recommend finding big CSS files and checking if we have zombie CSS in them. Additionally, using tools like purgeCSS to analyze your JS, CSS, and HTML files can help identify and eliminate any unnecessary CSS."
 
-If you know other ways to improve CSS perfomance, please share it in [twitter](https://twitter.com/Tom910ru)
+If you know other ways to improve CSS perfomance, please share it in [twitter](https://twitter.com/amarchenko_dev)
 
 ## What is next?
 
